@@ -5,6 +5,8 @@ import Stats from '../components/Stats'
 import About from '../components/About'
 import Services from '../components/Services'
 import Courses from '../components/Courses'
+import Destinations from '../components/Destinations'
+import Academic from '../components/Academic'
 import WhyChooseUs from '../components/WhyChooseUs'
 import Process from '../components/Process'
 import Testimonials from '../components/Testimonials'
@@ -24,6 +26,8 @@ export default function HomePage() {
       <About />
       <Services />
       <Courses />
+      <Destinations />
+      <Academic />
       <WhyChooseUs />
       <Process />
       <Testimonials compact />

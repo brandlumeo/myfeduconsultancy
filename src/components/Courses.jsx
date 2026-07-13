@@ -13,8 +13,9 @@ import {
   FaLaptopCode,
   FaBookOpen,
   FaArrowRight,
+  FaGlobe,
 } from 'react-icons/fa'
-import { coursesAfter12th, coursesAfterUG } from '../data/siteData'
+import { coursesAfter12th, coursesAfterUG, coursesByCountry } from '../data/siteData'
 
 const categoryIcons = {
   Medical: FaHeartbeat,
@@ -80,6 +81,83 @@ function CategoryPanel({ group, index, accent }) {
   )
 }
 
+function CountryCourseMap() {
+  return (
+    <div className="mt-14">
+      <div className="mb-8 text-center">
+        <span className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-brand-600">
+          <FaGlobe /> Courses by Country
+        </span>
+        <h3 className="mt-2 text-2xl font-bold text-brand-900 sm:text-3xl">
+          Which Courses in Which Country?
+        </h3>
+        <p className="mx-auto mt-3 max-w-2xl text-slate-600">
+          See the type of programs we help you apply for in India and popular study-abroad
+          destinations.
+        </p>
+      </div>
+
+      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {coursesByCountry.map((item) => (
+          <article
+            key={item.country}
+            className={`overflow-hidden rounded-3xl border transition hover:-translate-y-1 hover:shadow-lg ${
+              item.type === 'Domestic'
+                ? 'border-brand-200 bg-gradient-to-br from-brand-600 to-brand-900 text-white'
+                : 'border-slate-100 bg-white shadow-sm'
+            }`}
+          >
+            <div className="border-b border-white/10 p-5">
+              <div className="flex items-center justify-between gap-2">
+                <h4
+                  className={`text-lg font-bold ${
+                    item.type === 'Domestic' ? 'text-white' : 'text-brand-900'
+                  }`}
+                >
+                  <span className="mr-2">{item.flag}</span>
+                  {item.country}
+                </h4>
+                <span
+                  className={`rounded-full px-2 py-0.5 text-[10px] font-bold uppercase ${
+                    item.type === 'Domestic'
+                      ? 'bg-white/20 text-white'
+                      : 'bg-brand-50 text-brand-700'
+                  }`}
+                >
+                  {item.type}
+                </span>
+              </div>
+            </div>
+            <div className="p-5 pt-4">
+              <p
+                className={`mb-3 text-xs font-semibold uppercase tracking-wide ${
+                  item.type === 'Domestic' ? 'text-brand-200' : 'text-slate-500'
+                }`}
+              >
+                Courses we provide guidance for
+              </p>
+              <div className="flex flex-wrap gap-1.5">
+                {item.courses.map((course) => (
+                  <span
+                    key={course}
+                    className={`rounded-lg px-2.5 py-1 text-xs font-medium ${
+                      item.type === 'Domestic'
+                        ? 'bg-white/15 text-white'
+                        : 'border border-brand-100 bg-brand-50 text-slate-700'
+                    }`}
+                  >
+                    {course}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 export default function Courses({ standalone = false }) {
   const [activeTab, setActiveTab] = useState('ug')
   const data = activeTab === 'ug' ? coursesAfter12th : coursesAfterUG
@@ -95,7 +173,8 @@ export default function Courses({ standalone = false }) {
             </span>
             <h2 className="section-title mt-2">Programs After 12th & Graduation</h2>
             <p className="section-subtitle mx-auto">
-              Explore undergraduate and postgraduate programs we help students secure admissions for.
+              Explore undergraduate and postgraduate programs — and see which course types we guide
+              for in each country.
             </p>
           </div>
         )}
@@ -220,10 +299,12 @@ export default function Courses({ standalone = false }) {
           </div>
         )}
 
+        <CountryCourseMap />
+
         <div className="mt-14 overflow-hidden rounded-3xl bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 p-8 text-center text-white shadow-2xl lg:p-12">
-          <p className="text-xl font-bold sm:text-2xl">Not sure which course is right for you?</p>
+          <p className="text-xl font-bold sm:text-2xl">Not sure which course or country is right?</p>
           <p className="mx-auto mt-3 max-w-lg text-brand-100">
-            Book a free counseling session and our experts will help you choose the best path.
+            Book a free counseling session — we will match the best course and destination for you.
           </p>
           <Link
             to="/contact"

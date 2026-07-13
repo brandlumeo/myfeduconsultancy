@@ -40,36 +40,178 @@ export const services = [
     description:
       'Personalized guidance to help you choose the right course based on your interests, aptitude, and career goals.',
     icon: 'book',
+    includes: [
+      'Aptitude & interest assessment',
+      'UG & PG course shortlisting',
+      'India vs abroad comparison',
+      'Career pathway planning',
+    ],
   },
   {
     title: 'College Admissions',
     description:
       'End-to-end support for domestic and international admissions to top universities and colleges.',
     icon: 'school',
+    includes: [
+      'College & university shortlisting',
+      'Application filing & follow-up',
+      'Entrance & eligibility guidance',
+      'Seat confirmation support',
+    ],
   },
   {
     title: 'Career Counseling',
     description:
       'Expert career counseling to align your education path with long-term professional success.',
     icon: 'compass',
+    includes: [
+      'One-to-one counseling sessions',
+      'Industry & job-market insights',
+      'Stream & specialization advice',
+      'Parent–student joint sessions',
+    ],
   },
   {
     title: 'Documentation Support',
     description:
       'Complete assistance with application forms, certificates, transcripts, and admission paperwork.',
     icon: 'document',
+    includes: [
+      'Document checklist & review',
+      'Certificate & transcript help',
+      'SOP / personal statement support',
+      'Application form filling',
+    ],
   },
   {
     title: 'Visa Assistance',
     description:
       'Professional guidance for student visa applications, documentation, and interview preparation.',
     icon: 'globe',
+    includes: [
+      'Student visa documentation',
+      'Visa form & filing support',
+      'Interview preparation',
+      'Travel & pre-departure tips',
+    ],
   },
   {
     title: 'Scholarship Guidance',
     description:
       'Help identifying and applying for scholarships, grants, and financial aid opportunities.',
     icon: 'award',
+    includes: [
+      'Scholarship eligibility check',
+      'Grant & aid shortlisting',
+      'Application assistance',
+      'Fee & budget planning',
+    ],
+  },
+]
+
+export const coursesByCountry = [
+  {
+    country: 'India',
+    flag: '🇮🇳',
+    type: 'Domestic',
+    courses: [
+      'MBBS',
+      'BDS',
+      'Nursing',
+      'Paramedical',
+      'Pharmacy',
+      'B.Tech / BE',
+      'BBA / B.Com',
+      'BA / B.Sc / BCA',
+      'MD / MS',
+      'MBA / PGDM',
+      'MCA',
+    ],
+  },
+  {
+    country: 'United Kingdom',
+    flag: '🇬🇧',
+    type: 'International',
+    courses: [
+      'Nursing',
+      'Health Sciences',
+      'Business / MBA',
+      'Engineering',
+      'Computer Science',
+      'Arts & Sciences',
+    ],
+  },
+  {
+    country: 'Canada',
+    flag: '🇨🇦',
+    type: 'International',
+    courses: [
+      'Nursing',
+      'Paramedical / Health Care',
+      'Engineering & IT',
+      'Business Management',
+      'Computer Applications',
+      'Arts & Sciences',
+    ],
+  },
+  {
+    country: 'Australia',
+    flag: '🇦🇺',
+    type: 'International',
+    courses: [
+      'Nursing',
+      'Allied Health',
+      'Engineering',
+      'Business / MBA',
+      'IT & Computing',
+      'Pharmacy-related programs',
+    ],
+  },
+  {
+    country: 'Germany',
+    flag: '🇩🇪',
+    type: 'International',
+    courses: [
+      'Engineering & Technology',
+      'Computer Science',
+      'Management',
+      'Applied Sciences',
+    ],
+  },
+  {
+    country: 'USA',
+    flag: '🇺🇸',
+    type: 'International',
+    courses: [
+      'Engineering & Technology',
+      'Business / MBA',
+      'Computer Science',
+      'Health Sciences',
+      'Arts & Sciences',
+    ],
+  },
+  {
+    country: 'UAE',
+    flag: '🇦🇪',
+    type: 'International',
+    courses: [
+      'Business / Management',
+      'IT & Computing',
+      'Engineering',
+      'Health Sciences',
+    ],
+  },
+  {
+    country: 'Malaysia',
+    flag: '🇲🇾',
+    type: 'International',
+    courses: [
+      'Medicine-related pathways',
+      'Engineering',
+      'Business',
+      'IT & Computing',
+      'Hospitality & Management',
+    ],
   },
 ]
 
@@ -353,5 +495,142 @@ export const chatbotReplies = [
     keywords: ['thank', 'thanks', 'ok', 'okay'],
     response:
       "You're welcome! If you need anything else, just ask — or tap Continue on WhatsApp to speak with a counselor.",
+  },
+]
+
+export const destinations = [
+  {
+    name: 'India',
+    type: 'Domestic',
+    highlight: 'Top medical, engineering & management colleges across India',
+    places: ['Kerala', 'Karnataka', 'Tamil Nadu', 'Maharashtra', 'Delhi NCR', 'Rajasthan'],
+  },
+  {
+    name: 'United Kingdom',
+    type: 'International',
+    highlight: 'World-class universities with strong career outcomes',
+    places: ['London', 'Manchester', 'Birmingham', 'Edinburgh', 'Glasgow'],
+  },
+  {
+    name: 'Canada',
+    type: 'International',
+    highlight: 'Quality education with post-study work opportunities',
+    places: ['Toronto', 'Vancouver', 'Montreal', 'Ottawa', 'Calgary'],
+  },
+  {
+    name: 'Australia',
+    type: 'International',
+    highlight: 'Globally ranked universities and vibrant student life',
+    places: ['Sydney', 'Melbourne', 'Brisbane', 'Perth', 'Adelaide'],
+  },
+  {
+    name: 'Germany',
+    type: 'International',
+    highlight: 'Affordable tuition and excellent engineering programs',
+    places: ['Berlin', 'Munich', 'Hamburg', 'Frankfurt', 'Stuttgart'],
+  },
+  {
+    name: 'USA',
+    type: 'International',
+    highlight: 'Leading research universities and diverse campus life',
+    places: ['New York', 'California', 'Texas', 'Massachusetts', 'Illinois'],
+  },
+  {
+    name: 'UAE',
+    type: 'International',
+    highlight: 'Modern campuses and international university branches',
+    places: ['Dubai', 'Abu Dhabi', 'Sharjah'],
+  },
+  {
+    name: 'Malaysia',
+    type: 'International',
+    highlight: 'Cost-effective study options with English-medium programs',
+    places: ['Kuala Lumpur', 'Penang', 'Johor Bahru'],
+  },
+]
+
+export const academicAreas = [
+  {
+    title: 'Medical & Health Sciences',
+    description: 'MBBS, BDS, Nursing, Paramedical, and allied health pathways with expert counseling.',
+    programs: ['MBBS', 'BDS', 'B.Sc Nursing', 'BPT', 'Pharmacy'],
+  },
+  {
+    title: 'Engineering & Technology',
+    description: 'Guidance for B.Tech / BE across core and emerging technology branches.',
+    programs: ['Computer Science', 'Mechanical', 'Civil', 'ECE', 'AI & Data Science'],
+  },
+  {
+    title: 'Management & Commerce',
+    description: 'Business and commerce programs for undergraduate and postgraduate careers.',
+    programs: ['BBA', 'B.Com', 'MBA', 'PGDM', 'M.Com'],
+  },
+  {
+    title: 'Arts, Science & IT',
+    description: 'Flexible academic options in arts, pure sciences, and computer applications.',
+    programs: ['BA', 'B.Sc', 'BCA', 'MCA', 'MA / M.Sc'],
+  },
+]
+
+export const topUniversities = [
+  {
+    name: 'AIIMS',
+    location: 'India',
+    focus: 'Medical',
+  },
+  {
+    name: 'JIPMER',
+    location: 'India',
+    focus: 'Medical',
+  },
+  {
+    name: 'IITs / NITs',
+    location: 'India',
+    focus: 'Engineering',
+  },
+  {
+    name: 'Manipal Academy of Higher Education',
+    location: 'India',
+    focus: 'Multi-disciplinary',
+  },
+  {
+    name: 'Amrita Vishwa Vidyapeetham',
+    location: 'India',
+    focus: 'Medical & Engineering',
+  },
+  {
+    name: 'Christ University',
+    location: 'India',
+    focus: 'Arts & Management',
+  },
+  {
+    name: 'University of Manchester',
+    location: 'UK',
+    focus: 'Research & Academics',
+  },
+  {
+    name: 'University of Toronto',
+    location: 'Canada',
+    focus: 'Multi-disciplinary',
+  },
+  {
+    name: 'University of Melbourne',
+    location: 'Australia',
+    focus: 'Global Rankings',
+  },
+  {
+    name: 'Technical University of Munich',
+    location: 'Germany',
+    focus: 'Engineering',
+  },
+  {
+    name: 'University of California',
+    location: 'USA',
+    focus: 'Research Universities',
+  },
+  {
+    name: 'University of Dubai',
+    location: 'UAE',
+    focus: 'Business & IT',
   },
 ]
