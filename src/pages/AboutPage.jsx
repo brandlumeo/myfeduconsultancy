@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import PageBanner from '../components/PageBanner'
 import About from '../components/About'
+import Team from '../components/Team'
 import WhyChooseUs from '../components/WhyChooseUs'
 import Process from '../components/Process'
 import FAQ from '../components/FAQ'
@@ -48,6 +49,7 @@ export default function AboutPage() {
       </PageBanner>
 
       <About standalone />
+      <Team />
       <WhyChooseUs />
 
       <section id="process" className="scroll-mt-24 border-t border-brand-100 bg-white py-16 lg:py-24">

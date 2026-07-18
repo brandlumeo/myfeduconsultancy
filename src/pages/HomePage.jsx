@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Hero from '../components/Hero'
 import Stats from '../components/Stats'
 import About from '../components/About'
+import Team from '../components/Team'
 import Services from '../components/Services'
 import Courses from '../components/Courses'
 import Destinations from '../components/Destinations'
@@ -24,6 +25,7 @@ export default function HomePage() {
       <Hero />
       <Stats />
       <About />
+      <Team />
       <Services />
       <Courses />
       <Destinations />

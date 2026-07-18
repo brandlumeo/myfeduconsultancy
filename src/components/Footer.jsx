@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { FaGraduationCap, FaInstagram, FaFacebook, FaWhatsapp } from 'react-icons/fa'
+import { FaInstagram, FaFacebook, FaWhatsapp } from 'react-icons/fa'
 import { siteInfo, contact, socialLinks } from '../data/siteData'
 
 const quickLinks = [
@@ -17,11 +17,12 @@ export default function Footer() {
       <div className="section-container py-12 lg:py-16">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link to="/" className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 text-white">
-                <FaGraduationCap className="text-xl" />
-              </div>
-              <span className="text-lg font-bold text-white">{siteInfo.name}</span>
+            <Link to="/" className="inline-block rounded-xl bg-white p-2 shadow-sm">
+              <img
+                src="/logo.png"
+                alt={siteInfo.name}
+                className="h-12 w-auto object-contain"
+              />
             </Link>
             <p className="mt-4 text-sm leading-relaxed">{siteInfo.tagline}</p>
             <div className="mt-4 flex gap-3">

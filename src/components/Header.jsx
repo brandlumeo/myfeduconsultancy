@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { FaBars, FaTimes, FaGraduationCap } from 'react-icons/fa'
+import { FaBars, FaTimes } from 'react-icons/fa'
 import { siteInfo } from '../data/siteData'
 
 const navLinks = [
@@ -55,26 +55,15 @@ export default function Header() {
     >
       <div className="section-container">
         <div className="flex h-16 items-center justify-between lg:h-20">
-          <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-600 text-white">
-              <FaGraduationCap className="text-xl" />
-            </div>
-            <div>
-              <span
-                className={`block text-lg font-bold leading-tight ${
-                  showSolid ? 'text-brand-900' : 'text-white'
-                }`}
-              >
-                {siteInfo.name}
-              </span>
-              <span
-                className={`hidden text-xs sm:block ${
-                  showSolid ? 'text-brand-600' : 'text-brand-200'
-                }`}
-              >
-                Education Consultancy
-              </span>
-            </div>
+          <Link to="/" className="flex items-center gap-2.5">
+            <img
+              src="/logo.png"
+              alt={siteInfo.name}
+              className={`h-11 w-auto rounded-lg object-contain sm:h-12 ${
+                showSolid ? '' : 'bg-white/95 p-1 shadow-sm'
+              }`}
+            />
+            <span className="sr-only">{siteInfo.name}</span>
           </Link>
 
           <nav className="hidden items-center gap-6 xl:gap-8 lg:flex">

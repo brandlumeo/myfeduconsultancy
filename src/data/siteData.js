@@ -34,6 +34,43 @@ export const socialLinks = {
   facebook: 'https://www.facebook.com/share/1GmMRBJ9Zx/?mibextid=wwXIfr',
 }
 
+export const team = [
+  {
+    name: 'Madhav Ansh',
+    role: 'Founder & CEO',
+  },
+  {
+    name: 'Akhil Anand',
+    role: 'Managing Director',
+    image: '/team/akhil-anand.png',
+  },
+  {
+    name: 'Muhammed Minhaj A P',
+    role: 'Chief Finance Officer',
+    image: '/team/muhammed-minhaj.png',
+  },
+  {
+    name: 'P Manoharan',
+    role: 'Chairman',
+    image: '/team/p-manoharan.png',
+    credentials: [
+      'Government Surveyor',
+      'Valuer',
+      'Court Expert Commissioner',
+      'Retired Naval Officer',
+    ],
+  },
+  {
+    name: 'Ashwanth M K',
+    role: 'Co-Founder',
+    image: '/team/ashwanth-mk.png',
+  },
+  {
+    name: 'Aghin Das K P',
+    role: 'Chief Marketing Officer',
+  },
+]
+
 export const services = [
   {
     title: 'Course Selection',
